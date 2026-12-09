@@ -5,7 +5,7 @@
 
 A bearish ETH call for Dec 10, 2026, built for the [ETH Tomorrow: Sharpest Price Call Wins](https://make.fun/bounty/u-hamsyh-eth-tomorrow-sharpest-price-call-wins-0dd87ac4) bounty on make.fun: one direction, one dated catalyst, one exact level that kills the call.
 
-> ETH falls tomorrow, Dec 10, to $1,355.00 as the Fed's Dec 9 25bp hike to 4.00%-4.25% drains dollar liquidity. A print at $1,467.20 proves this call wrong.
+> ETH falls tomorrow, Dec 10, to $1,355.00 as the Fed's Dec 9 25bp hike to 4.00%-4.25% drains dollar liquidity. A Binance ETH/USDT trade above $1,467.20 proves this call wrong.
 
 ## Run
 

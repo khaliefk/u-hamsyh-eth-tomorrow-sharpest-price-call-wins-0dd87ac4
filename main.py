@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "ETH falls tomorrow, Dec 10, to $1,355.00 as the Fed's Dec 9 25bp hike to 4.00%-4.25% drains dollar liquidity. A print at $1,467.20 proves this call wrong."
+ENTRY = "ETH falls tomorrow, Dec 10, to $1,355.00 as the Fed's Dec 9 25bp hike to 4.00%-4.25% drains dollar liquidity. A Binance ETH/USDT trade above $1,467.20 proves this call wrong."
 
 
 def main():
